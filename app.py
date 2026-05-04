@@ -27,7 +27,7 @@ def load_model():
     @st.cache_resource garante que o modelo é carregado apenas uma vez.
     Sem isso, o arquivo seria lido a cada clique do usuário.
     """
-    return joblib.load("src/model.pkl")
+    return joblib.load("model.pkl")
 
 pipeline = load_model()
 
